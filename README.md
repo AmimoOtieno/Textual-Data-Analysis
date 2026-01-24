@@ -1,7 +1,7 @@
 # Textual-Data-Analysis
 Classification and Topic Detection on Amazon reviews
 
-## 📌 Project Overview  
+## Project Overview  
 - **Objective**: Analyse Amazon reviews to **classify sentiments** (positive/negative) and **detect discussion topics**.
 - **Dataset**: Amazon product review dataset.
 - **Approach**:
@@ -12,7 +12,7 @@ Classification and Topic Detection on Amazon reviews
 
 ---
 
-## 🛠️ Tools & Libraries  
+## Tools & Libraries  
 - **Languages**: Python  
 - **Libraries**: pandas, numpy, nltk, scikit-learn, gensim, pyLDAvis, tensorflow, transformers  
 - **Visualization**: matplotlib, seaborn  
@@ -20,7 +20,7 @@ Classification and Topic Detection on Amazon reviews
 
 ---
 
-## 📂 Repository Structure  
+## Repository Structure  
 
 ```bash
 amazon-reviews-classification/
@@ -31,17 +31,10 @@ amazon-reviews-classification/
 │── requirements.txt             # Dependencies
 │── README.md                    # Project documentation
 ```
-📊 Results & Insights
+# Results & Insights
 
 Achieved high accuracy on sentiment classification.
 
 Identified key topics discussed in Amazon product reviews.
 
 Visualised topic distributions for better interpretability.
-
-📧 Contact
-
-👩‍💻 Author: Hellen Amimo
-📫 Email: hellenamimo72@gmail.com
-
-🔗 LinkedIn: linkedin.com/in/hellen-otieno
